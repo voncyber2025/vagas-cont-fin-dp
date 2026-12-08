@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Site de vagas de Financeiro, Contábil, Administrativo e DP.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/voncyber2025/vagas-cont-fin-dp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/voncyber2025/vagas-cont-fin-dp/issues"
+  },
+  "homepage": "https://github.com/voncyber2025/vagas-cont-fin-dp#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
